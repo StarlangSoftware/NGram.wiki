@@ -21,8 +21,8 @@ To add an sentence to NGram
 
 For example,
 
-	String[] text1 = {"ali", "topu", "at", "mehmet", "ayşe", "gitti"};
-	String[] text2 = {"ali", "top", "at", "ayşe", "gitti"};
+	String[] text1 = {"jack", "read", "books", "john", "mary", "went"};
+	String[] text2 = {"jack", "read", "books", "mary", "went"};
 	nGram = new NGram<String>(2);
 	nGram.addNGramSentence(text1);
 	nGram.addNGramSentence(text2);
@@ -59,11 +59,11 @@ To find the probability of an NGram:
 
 For example, to find the bigram probability:
 
-	a.getProbability("ali", "topu")
+	a.getProbability("jack", "reads")
 
 To find the trigram probability:
 
-	a.getProbability("ali", "topu", "at")
+	a.getProbability("jack", "reads", "books")
 
 ## Saving NGram
     
