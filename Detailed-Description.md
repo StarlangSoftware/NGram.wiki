@@ -30,7 +30,12 @@ For example,
 with the lines above, an empty NGram model is created and the sentences text1 and text2 are
 added to the bigram model.
 
-### Using Smoothings
+Another possibility is to create an Ngram from a corpus consisting of two dimensional String array such as
+
+	ArrayList<ArrayList<String>> corpus;
+	nGram = new NGram<>(simpleCorpus, 1);
+
+### Training With Smoothings
 
 NoSmoothing class is the simplest technique for smoothing. It doesn't require training.
 Only probabilities are calculated using counters. For example, to calculate the probabilities
